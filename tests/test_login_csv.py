@@ -30,6 +30,11 @@ def load_login_data():
 test_data = load_login_data()
 
 
+@pytest.fixture
+def login_page(page):
+    return LoginPage(page)
+
+
 @pytest.mark.parametrize(
     "data",
     test_data,

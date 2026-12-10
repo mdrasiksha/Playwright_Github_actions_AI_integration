@@ -40,6 +40,6 @@ def test_add_backpack_to_cart(page: Page):
 
     inventory_page = InventoryPage(page)
 
-    inventory_page.add_backpack_to_cart()
+    inventory_page.add_product_to_cart("sauce-labs-backpack")
 
     expect(inventory_page.cart_badge).to_have_text("1")
